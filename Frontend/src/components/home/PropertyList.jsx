@@ -70,7 +70,7 @@ const PropertyList = () => {
   return (
     <>
       {properties.length === 0 ? (
-        <p className={"not_found"}>Property not found</p>
+        <p className={"not_found"}>Loading...</p>
       ) : (
         <div className="propertylist" ref={propertyListRef}>
           {properties.map((property) => (
